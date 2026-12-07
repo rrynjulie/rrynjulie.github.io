@@ -6,7 +6,7 @@
   <title>임예나 | Backend Developer Portfolio</title>
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta content="" name="keywords">
-  <meta content="" name="description">
+  <meta content="임예나 | 백엔드 개발자 포트폴리오. Spring Boot 팀 프로젝트와 velog 학습 기록." name="description">
 
   <!-- Favicons -->
   <link href="img/favicon.png" rel="icon">
@@ -24,6 +24,7 @@
 
   <!-- Main Stylesheet File -->
   <link href="css/style.css" rel="stylesheet">
+  <!-- 한글 글꼴 (Noto Sans KR) -->
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- =======================================================
@@ -73,22 +74,22 @@
   <!--/ Nav End /-->
 
   <!--/ Intro Skew Star /-->
+  <!-- 첫 화면: text-slider-items의 문구가 쉼표(,) 기준으로 번갈아 타이핑됨 (typed.js) -->
   <div id="home" class="intro route bg-image" style="background-image: url(img/intro-bg.jpg)">
     <div class="overlay-itro"></div>
     <div class="intro-content display-table">
       <div class="table-cell">
         <div class="container">
-          <!--<p class="display-6 color-d">Hello, world!</p>-->
           <h1 class="intro-title mb-4">안녕하세요. 임예나입니다.</h1>
           <p class="intro-subtitle"><span class="text-slider-items">안정적인 서비스를 고민합니다,Spring Boot로 서비스를 만듭니다</span><strong
               class="text-slider"></strong></p>
-          <!-- <p class="pt-3"><a class="btn btn-primary btn js-scroll px-4" href="#about" role="button">Learn More</a></p> -->
         </div>
       </div>
     </div>
   </div>
   <!--/ Intro Skew End /-->
 
+  <!--/ Section About Star /-->
   <section id="about" class="about-mf sect-pt4 route">
     <div class="container">
       <div class="row">
@@ -111,6 +112,7 @@
                   </div>
                 </div>
                 <div class="skill-mf">
+                  <!-- Skill: 자기 평가 숙련도(%) / 막대 길이는 style의 width 값 -->
                   <p class="title-s">Skill</p>
                   <span>Java</span> <span class="pull-right">80%</span>
                   <div class="progress">
@@ -225,6 +227,8 @@
   </section>
   <!--/ Section Services End /-->
 
+  <!--/ Section Counter Star /-->
+  <!-- 숫자 기준: 팀 프로젝트 2개, 기술 스택 14개, velog 코딩테스트 글 15개, GitHub 저장소 8 (2026.12 기준) -->
    <div class="section-counter paralax-mf bg-image" style="background-image: url(img/counters-bg.jpg)">
     <div class="overlay-mf"></div>
     <div class="container">
@@ -278,6 +282,7 @@
   </div>
 
   <!--/ Section Portfolio Star /-->
+  <!-- Work: 카드를 누르면 GitHub 저장소로 이동됨 / 이미지는 16:9 비율로 통일함 (aspect-ratio) -->
     <section id="work" class="portfolio-mf sect-pt4 route">
     <div class="container">
       <div class="row">
@@ -361,6 +366,7 @@
 
 
   <!--/ Section Blog Star /-->
+  <!-- Blog: velog에 작성한 알고리즘 풀이 2편 (카드 누르면 velog 원문으로 이동) -->
     <section id="blog" class="blog-mf sect-pt4 route">
     <div class="container">
       <div class="row">
@@ -447,6 +453,7 @@
       <div class="row">
         <div class="col-sm-12">
           <div class="contact-mf">
+            <!-- 연락 폼은 서버(PHP)가 필요해 GitHub Pages에서 동작하지 않으므로 링크 방식으로 대체함 -->
             <div id="contact" class="box-shadow-full">
               <div class="row">
                 <div class="col-md-12">
@@ -519,6 +526,7 @@
   <script src="lib/lightbox/js/lightbox.min.js"></script>
   <script src="lib/typed/typed.min.js"></script>
   <!-- Contact Form JavaScript File -->
+  <!-- 템플릿 기본 포함 파일: 현재 연락 폼이 없어 사용하지 않음 -->
   <script src="contactform/contactform.js"></script>
 
   <!-- Template Main Javascript File -->
