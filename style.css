@@ -1295,3 +1295,11 @@ body, .lead, p, span, a, h1, h2, h3, h4, h5 {
 .paralax-mf .overlay-mf {
   opacity: 0.5 !important;
 }
+
+/* Work 카드 이미지 비율 통일하고 위쪽 기준으로 자름 */
+.work-box .work-img img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+}
