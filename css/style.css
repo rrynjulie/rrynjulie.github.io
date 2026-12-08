@@ -1265,15 +1265,21 @@ footer .credits a {
 }
 
 /* custom */
+
+/* 한글에 맞는 글꼴 적용 */
 body, .lead, p, span, a, h1, h2, h3, h4, h5 {
   font-family: 'Noto Sans KR', 'Open Sans', sans-serif;
 }
+
+/* About me 본문: 읽기 편하도록 글자 크기, 줄 간격, 단어 단위 줄바꿈 */
 .about-me .lead {
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.9;
   word-break: keep-all;
 }
+
+/* About 프로필 정보: 라벨(Name 등)을 위에, 값을 아래에 표시 */
 .about-info p {
   margin-bottom: 1rem;
   line-height: 1.5;
@@ -1283,7 +1289,17 @@ body, .lead, p, span, a, h1, h2, h3, h4, h5 {
   display: block;
   font-size: 0.85rem;
 }
+
+/* 숫자 구역, 연락처 구역 배경 위 막의 투명도 조절 */
 .overlay-mf,
 .paralax-mf .overlay-mf {
   opacity: 0.5 !important;
+}
+
+/* Work 카드 이미지 비율 통일하고 위쪽 기준으로 자름 */
+.work-box .work-img img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
 }
