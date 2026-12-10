@@ -1303,3 +1303,9 @@ body, .lead, p, span, a, h1, h2, h3, h4, h5 {
   object-fit: cover;
   object-position: top;
 }
+
+/* Blog 프로필 사진: 비율을 유지하고 위쪽 기준으로 자름 */
+.card-blog .avatar {
+  object-fit: cover;
+  object-position: top;
+}
