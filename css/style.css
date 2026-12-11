@@ -1309,3 +1309,30 @@ body, .lead, p, span, a, h1, h2, h3, h4, h5 {
   object-fit: cover;
   object-position: top;
 }
+
+/* Work, Blog, Services 카드: 옆 카드와 높이를 맞춤 */
+#work .row > [class*="col-"],
+#blog .row > [class*="col-"],
+#service .row > [class*="col-"] {
+  display: flex;
+}
+
+#work .work-box,
+#blog .card-blog,
+#service .service-box {
+  width: 100%;
+}
+
+#blog .card-blog .card-body-blog {
+  flex: 1;
+}
+
+/* 숫자 카운터: 글이 줄바꿈돼도 아이콘 높이가 같도록 위쪽 기준으로 맞춤 */
+.section-counter .row > [class*="col-"] {
+  display: flex;
+  align-items: flex-start;
+}
+
+.section-counter .counter-box {
+  width: 100%;
+}
