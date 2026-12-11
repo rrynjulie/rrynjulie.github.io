@@ -1311,9 +1311,9 @@ body, .lead, p, span, a, h1, h2, h3, h4, h5 {
 }
 
 /* Work, Blog, Services 카드: 옆 카드와 높이를 맞춤 */
-#work .row > [class*="col-"],
-#blog .row > [class*="col-"],
-#service .row > [class*="col-"] {
+#work .row > [class*="col-md-"],
+#blog .row > [class*="col-md-"],
+#service .row > [class*="col-md-"] {
   display: flex;
 }
 
